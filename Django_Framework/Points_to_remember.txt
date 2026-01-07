@@ -1,0 +1,4 @@
+1. Open git bash 
+2. To create virtual environement run command - python -m env_name env   Ex. python -m venv env 
+3. Activate virtual environement - source env/Scripts/activate
+4. 

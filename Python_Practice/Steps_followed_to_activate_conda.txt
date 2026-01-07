@@ -1,0 +1,5 @@
+
+1. conda config --add envs_dirs "C:\Users\Dhanashri.Pawar\Documents\Python_Bootcamp\Python_Practice"
+2. conda init powershell
+# Close and reopen PowerShell
+cond

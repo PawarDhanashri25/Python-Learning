@@ -1,0 +1,12 @@
+prefix=c:/Users/Dhanashri.Pawar/Documents/Python_Bootcamp/Python_Practice/denv/Library
+exec_prefix=c:/Users/Dhanashri.Pawar/Documents/Python_Bootcamp/Python_Practice/denv/Library
+libdir=c:/Users/Dhanashri.Pawar/Documents/Python_Bootcamp/Python_Practice/denv/Library/lib
+includedir=c:/Users/Dhanashri.Pawar/Documents/Python_Bootcamp/Python_Practice/denv/Library/include
+
+Name: libzmq
+Description: 0MQ c++ library
+Version: 4.3.5
+Libs: -L${libdir} -lzmq
+Libs.private: -lstdc++ 
+Requires.private: 
+Cflags: -I${includedir} 
